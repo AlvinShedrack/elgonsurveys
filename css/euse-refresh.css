@@ -1,0 +1,51 @@
+
+/* EUSE visual refresh — shared styling for every page */
+:root{--euse-forest:#173c31;--euse-deep:#102b25;--euse-lime:#c5dc85;--euse-paper:#f7f8f4;--euse-ink:#17241f;--euse-muted:#64716b;--euse-line:#e4e9e2}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"DM Sans","Poppins",Arial,sans-serif!important;color:var(--euse-ink)!important;background:#fff!important;line-height:1.7!important}
+img{max-width:100%}
+a{transition:color .2s ease,background .2s ease,transform .2s ease}
+.navbar{position:sticky!important;top:0;z-index:1000;background:rgba(16,43,37,.97)!important;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px clamp(16px,4vw,54px)!important;box-shadow:0 8px 24px #102b2515}
+.navbar img{width:52px!important;height:52px!important;object-fit:contain;flex-shrink:0}
+.navbar h1{font:800 clamp(15px,2vw,24px)/1.25 "Manrope",Arial,sans-serif!important;color:#fff!important;margin:0!important;letter-spacing:-.035em}
+.navbar .list{margin-left:auto!important;padding:0!important}
+.navbar .navList{display:flex;align-items:center;gap:4px;margin:0!important;padding:0}
+.navbar .navLin{font:600 13px/1.2 "DM Sans",Arial,sans-serif!important;color:#f4f7ef!important;padding:12px 14px!important;border-radius:8px;letter-spacing:.02em}
+.navbar .navLin:hover,.navbar .navLin:focus{color:var(--euse-lime)!important;background:#ffffff12}
+.menu-icon{display:none}
+.contact2-header{background:var(--euse-lime)!important;color:var(--euse-deep)!important;padding:9px 15px!important}
+.apply-btn{color:var(--euse-deep)!important;font-weight:700;text-decoration:none}
+.apply-btn h3{font-size:14px;margin:0}
+h1,h2,h3,h4{font-family:"Manrope","Poppins",Arial,sans-serif;letter-spacing:-.025em}
+section:not(.hero){scroll-margin-top:95px}
+.contact-header,.gallery-header,.about-header{background:var(--euse-forest)!important;color:#fff!important;padding:54px 20px!important;text-align:center}
+.contact-header h1,.gallery-header h1,.about-header h1{font-size:clamp(30px,5vw,48px)!important;font-weight:800}
+.contact-container,.gallery-container,.about-content{width:min(1100px,calc(100% - 36px))!important;max-width:1100px!important;margin:54px auto!important}
+.contact-container{gap:28px!important}
+.contact-details,.contact-form,.about-content{background:var(--euse-paper)!important;border:1px solid var(--euse-line);border-radius:18px;padding:clamp(22px,4vw,38px)!important;box-shadow:0 14px 40px #102b2508}
+.contact-details h2,.contact-form h2{color:var(--euse-forest)!important;font-weight:800}
+form input,form textarea,form select{border:1px solid #d7dfd6!important;border-radius:9px!important;padding:13px 15px!important;background:#fff!important;outline:none}
+form input:focus,form textarea:focus{border-color:var(--euse-forest)!important;box-shadow:0 0 0 3px #173c3115}
+form button,.btn,button[type=submit]{background:var(--euse-forest)!important;color:white!important;border:0!important;border-radius:999px!important;padding:13px 24px!important;font-weight:700!important}
+form button:hover,.btn:hover{background:var(--euse-deep)!important;transform:translateY(-1px)}
+.team-card,.gallery-item{border:1px solid var(--euse-line)!important;border-radius:16px!important;overflow:hidden;box-shadow:0 12px 32px #102b2510!important}
+.team-card{background:#fff!important;color:var(--euse-ink)!important}
+.team-card:hover,.gallery-item:hover{transform:translateY(-4px)}
+.team-card h2,.team-card h3{color:var(--euse-forest)}
+.team-card img{object-fit:cover}
+footer,.footer,.py-5[style*="background"]{background:var(--euse-deep)!important;color:#eaf0e9!important}
+footer a,.footer a{color:#dce9d0!important}
+footer a:hover,.footer a:hover{color:var(--euse-lime)!important}
+.footer-liinks-div a{font-size:14px!important;text-decoration:none}
+main,.main-content{min-height:55vh}
+p{max-width:75ch}
+@media(max-width:800px){
+ .navbar{flex-wrap:wrap!important;padding:12px 16px!important}
+ .navbar h1{flex:1;font-size:16px!important}
+ .menu-icon{display:block!important;cursor:pointer;color:white;font-size:28px!important;margin:0!important}
+ .navbar .list{display:none!important;width:100%;margin:0!important}
+ .navbar .list.active{display:block!important;position:static!important;width:100%!important;height:auto!important;background:transparent!important;padding:8px 0!important}
+ .navbar .list.active .navList{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:2px}
+ .navbar .navLin{display:block;padding:13px 16px!important}
+ .contact-container{margin:28px auto!important}
+}
